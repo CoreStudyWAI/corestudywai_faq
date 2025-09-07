@@ -1,0 +1,24 @@
+{
+  "faqs": [
+    {
+      "question": "How do I redeem my coins?",
+      "answer": "Go to Rewards > Select Flipkart Gift Card > Redeem."
+    },
+    {
+      "question": "How do I reset my password?",
+      "answer": "Click 'Forgot Password' on the login page and follow the steps."
+    },
+    {
+      "question": "Why am I not receiving notifications?",
+      "answer": "Check device settings to ensure notifications are enabled."
+    }
+     {
+    "question": "How to use CoreStudyWAI?",
+    "answer": "You can browse semesters, select subjects, and select UNIT,  read study material."
+  },
+  {
+    "question": "Can I use the app offline?",
+    "answer": "No,This feature is still under developement when its complete will notify you."
+  }
+  ]
+}
